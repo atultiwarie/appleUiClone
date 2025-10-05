@@ -1,0 +1,476 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+/* Navigation Styles */
+
+.nav{
+     background-color: #454545; 
+      position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+    }
+    
+.nav-list {
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-list li{
+    list-style: none;
+}
+.nav-list a{
+     color: #f5f5f7;
+     text-decoration: none;
+    font-family:  sans-serif;
+        
+}
+
+/* Page 1 styles */
+
+#page1{
+    height: 95%;
+    width: 100%;
+    background-color: black;
+    background-image: url("https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_mediumtall.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% ;
+    background-position:center 80%;
+}
+
+#page1 h1{
+    color: white;
+    text-align: center;
+    padding-top: 80px;
+    font-size: 50px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 600;
+}
+
+#page1 h4{
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 30px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 600;
+}
+
+/* Button Styles */
+
+.btn{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 20px;
+
+}
+
+.btn1{
+    background-color: #0077ED;
+    color: white;  
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
+
+.btn2{
+    color: #0077ED;
+    background-color: #F5F5F7;
+    border: 1px solid #0077ED;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn2:hover{
+    background-color: #0077ED;
+    border: none;
+    color:#F5F5F7 ;
+    border: 1px solid transparent;
+}
+
+/* Page 2 styles */
+
+#page2{
+    height: 94%;
+    width: 100%;
+    background-color: #F5F5F7;
+    margin-top: 20px;
+    background-image: url("https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_mediumtall.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+
+}
+
+
+#page2 h1{
+    text-align: center;
+    padding-top: 30px;
+    font-size: 50px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 600;
+}
+
+#page2 h4{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 30px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 600;
+}
+
+/* Page 3 styles */
+
+#page3{
+    height: 94%;
+    width: 100%;
+    background-color: #F5F5F7;
+    margin-top: 20px;
+    background-image: url("https://www.apple.com/v/home/ch/images/heroes/iphone-17/hero_iphone_17__c5vvimu9a20y_mediumtall.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+}
+
+#page3 h1{
+    text-align: center;
+    padding-top: 30px;
+    font-size: 50px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 600;
+}
+
+#page3 h4{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 30px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 600;
+}
+
+/* Page 4 styles */
+
+
+#page4{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#left{
+    float: left;
+    width: 50%;
+    height: 95%;
+    background-color: #F5F5F7;
+    background-image: url("https://www.apple.com/v/home/ch/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_medium.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center; 
+}
+
+#left .p1{
+    font-size: 35px;
+    padding-top: 30px;
+    margin-top: 50px;
+}
+
+#left .p2{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+#right{
+    float: right;
+    width: 50%;
+    height: 95%;
+    background-color: #F5F5F7;
+    background-image: url("https://www.apple.com/v/home/ch/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_medium.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+
+#right h1{
+    font-size: 35px;
+    padding-top: 30px;
+    margin-top: 50px;
+}
+
+#right p{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Page 5 styles */
+
+#page5{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+#left1{
+    float: left;
+    width: 50%;
+    height: 100%;
+    background-image: url("https://www.apple.com/v/home/ch/images/promos/macbook-air/promo_macbook_air__fqowrtnxewqe_medium.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+}
+
+#left1 h1{
+    font-size: 35px;
+    padding-top: 30px;
+    margin-top: 50px;
+    font-weight: 600;
+}
+
+#left1 p{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: 500;
+}
+
+#right1{
+    float: right;
+    width: 50%;
+    height: 100%;
+    background-image: url("https://www.apple.com/v/home/ch/images/promos/ipad-air/promo_ipad_air_avail__6i02t7nujr62_medium.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+}
+
+#right1 .p1{
+    font-size: 40px;
+    margin-top: 50px;
+    padding-top: 30px;
+    font-weight: 500;
+}
+
+#right1 .p1 span{
+    font-size: 35px;
+    font-weight: 600;
+    color:#0F67BB;
+    font-style: italic;   
+}
+
+#right1 .p2{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Page 6 styles */
+
+#page6{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+#page6 #left3{
+    float: left;
+    width: 50%;
+    height: 100%;
+    background-image: url("https://www.apple.com/v/home/ch/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_medium.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+}
+
+#left3 .p1{
+    font-size: 40px;
+    margin-top: 50px;
+    padding-top: 30px;
+    font-weight: bolder;
+}
+
+#left3 .p1 span{
+  padding: 0;
+  margin: 0;
+  font-size: 30px;
+  font-weight: bolder;  
+}
+
+#left3 .p2{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: 500;
+}
+
+#page6 #right3{
+    float: right;
+    width: 50%;
+    height: 100%;
+    background-image: url("https://www.apple.com/v/home/ch/images/promos/apple-card/promo_apple_card__5cm7draujpey_medium.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+}
+
+#right3 .p1{
+    font-size: 40px;
+    margin-top: 65px;
+    padding-top: 30px;
+    font-weight: bolder;
+}
+#right3 .p1 span{
+  padding: 0;
+  margin: 0;
+  font-size: 30px;
+  font-weight: bolder;  
+}
+
+#right3 .p2{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Footer Styles */
+
+.footer {
+  background-color: #f5f5f7;
+  color: #6e6e73;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  padding: 40px 80px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+  padding-bottom: 30px;
+}
+
+.footer-column h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 6px 0;
+}
+
+.footer-column a {
+  text-decoration: none;
+  color: #6e6e73;
+  transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+  color: #000;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+}
+
+.footer-bottom p {
+  color: #6e6e73;
+  font-size: 13px;
+}
+
+
+.footer-bottom hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #d2d2d7;
+}
+
+.legal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.legal ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+.legal ul li a {
+  color: #6e6e73;
+  text-decoration: none;
+}
+
+.legal ul li a:hover {
+  color: #000;
+}
+
+/* Responsive Styles */
+
